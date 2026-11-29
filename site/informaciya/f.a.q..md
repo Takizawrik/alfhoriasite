@@ -1,0 +1,40 @@
+---
+description: Ответы на часто задаваемые вопросы.
+icon: circle-question
+---
+
+# F.A.Q.
+
+<details>
+
+<summary><strong>Есть ли карта сервера?</strong></summary>
+
+Да, есть: [клик](http://31.77.147.68:25570/#world:-4629:0:-5995:968:0:0:0:0:perspective)
+
+</details>
+
+<details>
+
+<summary><strong>Беслатная ли проходка?</strong></summary>
+
+Бесплатная. Нужно только зайти на[ дискорд сервер](https://discord.gg/GamSyAZEWF) и заполнить заявку.
+
+</details>
+
+<details>
+
+<summary><strong>Какая валюта используется на сервере?</strong></summary>
+
+Валютой на нашем сервере является «**АР**»:\
+**-** Алмазоносный Глубинный Сланец;\
+**-** Алмазная Руда.
+
+</details>
+
+<details>
+
+<summary><strong>Какие размеры мира?</strong></summary>
+
+Размер мира 15000x15000 блоков
+
+</details>
